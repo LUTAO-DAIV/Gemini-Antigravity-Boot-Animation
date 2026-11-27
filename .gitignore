@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+tools/_*
+tools/*.wav
+tools/*.mp3
+.DS_Store
+Thumbs.db

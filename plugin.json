@@ -1,0 +1,12 @@
+{
+  "name": "gemini-intro",
+  "displayName": "星穹双子 · Gemini 觉醒开场",
+  "description": "原创 Gemini 星穹双子先知主题 Antigravity 开场动画：纯黑宇宙一镜到底、日语超燃台词配音与双语字幕，支持左侧边栏与面板随时触发。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "播放 Gemini 觉醒开场动画",
+    "在侧边面板打开星穹双子开场",
+    "再放一次 Gemini 日语超燃开场"
+  ]
+}

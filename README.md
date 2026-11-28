@@ -140,3 +140,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install-plugin.ps1
 
 - 本项目以 **[GNU General Public License v3.0](./LICENSE)** 发布。
 - 架构设计与前端演出系统改编自 [xxjj2024/Roxy-Antigravity-Boot-Animation](https://github.com/xxjj2024/Roxy-Antigravity-Boot-Animation)（GPL-3.0）及上游 [wynneceles/ai-boot-animations](https://github.com/wynneceles/ai-boot-animations)（GPL-3.0）。
+- 作者创作主页：[一份素材两篇稿（爱发电）](https://afdian.com/a/one-source-two-posts)
